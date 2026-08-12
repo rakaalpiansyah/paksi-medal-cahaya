@@ -35,7 +35,7 @@ export const pengurus = [
     jabatan: "Bendahara",
     periode: "2022 – 2026",
     deskripsi:
-      "Akuntan profesional yang mengelola keuangan paguyuban dengan transparansi dan akuntabilitas tinggi selama lebih dari 15 tahun.",
+      "Akuntan profesional yang mengelola keuangan paguron dengan transparansi dan akuntabilitas tinggi selama lebih dari 15 tahun.",
     initials: "HW",
     gradient: "from-blue-400 to-blue-600",
   },
@@ -75,7 +75,7 @@ export const pengurus = [
     jabatan: "Koordinator Pemuda",
     periode: "2022 – 2026",
     deskripsi:
-      "Generasi muda PAKSI yang menginisiasi program digitalisasi dan media sosial paguyuban. Aktif menyelenggarakan workshop silat untuk milenial.",
+      "Generasi muda PAKSI yang menginisiasi program digitalisasi dan media sosial paguron. Aktif menyelenggarakan workshop silat untuk milenial.",
     initials: "MR",
     gradient: "from-orange-400 to-orange-600",
   },

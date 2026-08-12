@@ -26,8 +26,11 @@ function generateJWT($userId, $username) {
 }
 
 function validateJWT() {
-    $headers = apache_request_headers();
-    $authHeader = isset($headers['Authorization']) ? $headers['Authorization'] : '';
+    $authHeader = '';
+    if (function_exists('apache_request_headers')) {
+        $headers = apache_request_headers();
+        $authHeader = isset($headers['Authorization']) ? $headers['Authorization'] : '';
+    }
     
     // Support untuk Nginx/FastCGI jika apache_request_headers tidak jalan
     if (empty($authHeader) && isset($_SERVER['HTTP_AUTHORIZATION'])) {

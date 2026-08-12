@@ -20,7 +20,7 @@ export const sejarah = [
     tahun: "1998",
     judul: "Pengakuan IPSI",
     deskripsi:
-      "PAKSI mendapat pengakuan resmi dari IPSI (Ikatan Pencak Silat Indonesia) sebagai paguyuban silat yang aktif dalam pelestarian budaya bela diri tradisional di tingkat nasional.",
+      "PAKSI mendapat pengakuan resmi dari IPSI (Ikatan Pencak Silat Indonesia) sebagai paguron silat yang aktif dalam pelestarian budaya bela diri tradisional di tingkat nasional.",
     icon: "📜",
   },
   {
@@ -36,7 +36,7 @@ export const sejarah = [
     tahun: "2012",
     judul: "Prestasi Internasional",
     deskripsi:
-      "Anggota PAKSI berhasil meraih medali emas di kejuaraan pencak silat tingkat Asia Tenggara, mengharumkan nama paguyuban dan bangsa di kancah internasional.",
+      "Anggota PAKSI berhasil meraih medali emas di kejuaraan pencak silat tingkat Asia Tenggara, mengharumkan nama paguron dan bangsa di kancah internasional.",
     icon: "🥇",
   },
   {
@@ -52,7 +52,7 @@ export const sejarah = [
     tahun: "2019",
     judul: "Kontribusi UNESCO",
     deskripsi:
-      "Turut berkontribusi dalam upaya pengakuan pencak silat sebagai Warisan Budaya Takbenda UNESCO. PAKSI menjadi salah satu paguyuban yang aktif dalam dokumentasi budaya.",
+      "Turut berkontribusi dalam upaya pengakuan pencak silat sebagai Warisan Budaya Takbenda UNESCO. PAKSI menjadi salah satu paguron yang aktif dalam dokumentasi budaya.",
     icon: "🌍",
   },
   {

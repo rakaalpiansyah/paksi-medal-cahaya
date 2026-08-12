@@ -1,7 +1,7 @@
 import axios from 'axios';
 
-// Membaca URL dari file .env (jika ada), kalau tidak ada akan fallback ke '/api' (proxy lokal)
-export const API_BASE_URL = import.meta.env.VITE_API_URL || '/api';
+// Saat build (production) API langsung berada di root (''), saat lokal pakai proxy ('/api')
+export const API_BASE_URL = import.meta.env.PROD ? '' : '/api';
 
 const api = axios.create({
   baseURL: API_BASE_URL,

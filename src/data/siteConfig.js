@@ -4,9 +4,9 @@ export const siteConfig = {
   logoUrl: "", // Nanti isi path logo di sini (contoh: "/logo.png") jika ingin menampilkan gambar logo
   tagline: "Melestarikan Warisan Budaya Pencak Silat Nusantara",
   description:
-    "PAKSI adalah paguyuban yang didedikasikan untuk melestarikan dan mengembangkan seni bela diri pencak silat sebagai warisan budaya tak benda bangsa Indonesia. Dengan semangat persaudaraan, kami membina generasi penerus silat yang tangguh dan berbudi luhur.",
+    "PAKSI adalah paguron yang didedikasikan untuk melestarikan dan mengembangkan seni bela diri pencak silat sebagai warisan budaya tak benda bangsa Indonesia. Dengan semangat persaudaraan, kami membina generasi penerus silat yang tangguh dan berbudi luhur.",
   founded: "1985",
-  visi: "Menjadi paguyuban silat terdepan dalam melestarikan nilai-nilai luhur pencak silat sebagai warisan budaya nusantara yang diakui dunia internasional.",
+  visi: "Menjadi paguron silat terdepan dalam melestarikan nilai-nilai luhur pencak silat sebagai warisan budaya nusantara yang diakui dunia internasional.",
   misi: [
     "Melestarikan dan mengembangkan teknik pencak silat tradisional nusantara secara autentik",
     "Membina generasi muda dalam seni bela diri serta menanamkan nilai-nilai budi pekerti luhur",

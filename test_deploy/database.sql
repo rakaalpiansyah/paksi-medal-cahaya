@@ -1,0 +1,48 @@
+CREATE DATABASE IF NOT EXISTS paksi_medal;
+USE paksi_medal;
+
+CREATE TABLE IF NOT EXISTS users (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    username VARCHAR(50) UNIQUE NOT NULL,
+    password VARCHAR(255) NOT NULL,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+
+CREATE TABLE IF NOT EXISTS awards (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    title VARCHAR(150) NOT NULL,
+    recipient VARCHAR(100) NOT NULL,
+    category ENUM('Emas', 'Perak', 'Perunggu', 'Lainnya') NOT NULL,
+    date_won DATE NOT NULL,
+    image_url VARCHAR(255) DEFAULT NULL,
+    description TEXT DEFAULT NULL,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP
+);
+
+-- Insert default admin (password: admin123)
+-- Hash generated using password_hash('admin123', PASSWORD_BCRYPT)
+INSERT INTO users (username, password) 
+VALUES ('admin', '$2y$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi')
+ON DUPLICATE KEY UPDATE username=username;
+
+CREATE TABLE IF NOT EXISTS pengurus (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    nama VARCHAR(150) NOT NULL,
+    jabatan VARCHAR(100) NOT NULL,
+    periode VARCHAR(50) DEFAULT NULL,
+    deskripsi TEXT DEFAULT NULL,
+    image_url VARCHAR(255) DEFAULT NULL,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP
+);
+
+CREATE TABLE IF NOT EXISTS sejarah (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    tahun VARCHAR(20) NOT NULL,
+    judul VARCHAR(150) NOT NULL,
+    deskripsi TEXT DEFAULT NULL,
+    icon VARCHAR(50) DEFAULT '📜',
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP
+);
