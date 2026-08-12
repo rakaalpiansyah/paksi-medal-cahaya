@@ -1,0 +1,12 @@
+{
+    "name": "paksi/api",
+    "authors": [
+        {
+            "name": "Raka",
+            "email": "rakaalpiansyah@gmail.com"
+        }
+    ],
+    "require": {
+        "firebase/php-jwt": "^7.1"
+    }
+}
