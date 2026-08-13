@@ -5,9 +5,31 @@ const HeroSection = () => {
   return (
     <section className="min-h-screen flex items-center justify-center relative overflow-hidden">
       {/* Background Layers */}
-      <div className="absolute inset-0 bg-slate-50 dark:bg-dark-950 transition-colors duration-300"></div>
-      <div className="absolute inset-0 hero-pattern opacity-50 dark:opacity-100"></div>
-      <div className="absolute inset-0 hero-grid"></div>
+      <div className="absolute inset-0 bg-slate-900 transition-colors duration-300 overflow-hidden">
+        {siteConfig.heroVideoUrl ? (
+          <video 
+            autoPlay 
+            loop 
+            muted 
+            playsInline
+            className="absolute inset-0 w-full h-full object-cover opacity-50 mix-blend-overlay"
+          >
+            <source src={siteConfig.heroVideoUrl} type="video/mp4" />
+          </video>
+        ) : siteConfig.heroBgUrl ? (
+          <div 
+            className="absolute inset-0 w-full h-full bg-cover bg-center bg-no-repeat opacity-40 mix-blend-luminosity transform scale-105"
+            style={{ backgroundImage: `url('${siteConfig.heroBgUrl}')` }}
+          ></div>
+        ) : (
+          <div className="absolute inset-0 bg-slate-50 dark:bg-dark-950 transition-colors duration-300"></div>
+        )}
+      </div>
+      
+      {/* Overlays */}
+      <div className="absolute inset-0 bg-gradient-to-b from-dark-950/80 via-dark-950/40 to-dark-950/90"></div>
+      <div className="absolute inset-0 hero-pattern opacity-40 dark:opacity-60"></div>
+      <div className="absolute inset-0 hero-grid opacity-20"></div>
 
       {/* Corner Ornaments */}
       <div className="absolute inset-4 pointer-events-none hidden md:block">

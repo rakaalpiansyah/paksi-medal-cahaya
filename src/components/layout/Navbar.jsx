@@ -45,15 +45,15 @@ const Navbar = () => {
       <nav
         className={`fixed top-0 w-full z-[100] transition-all duration-300 h-20 border-b ${
           scrolled && !mobileMenuOpen
-            ? 'backdrop-blur-lg bg-white/80 dark:bg-dark-950/80 border-black/20 dark:border-white/10 shadow-sm'
+            ? 'bg-white dark:bg-dark-950 border-black/10 dark:border-white/10 shadow-md'
             : 'bg-transparent border-transparent'
         }`}
       >
-        <div className="max-w-7xl mx-auto px-4 md:px-6 h-full flex items-center justify-between">
+        <div className="w-full px-6 sm:px-16 lg:px-24 h-full flex items-center justify-between">
           {/* Logo */}
           <Link to="/" className="flex items-center gap-3 z-50">
             {siteConfig.logoUrl ? (
-              <img src={siteConfig.logoUrl} alt={siteConfig.name} className="h-12 w-auto" />
+              <img src={siteConfig.logoUrl} alt={siteConfig.name} className="h-10 md:h-12 w-auto object-contain rounded-full shadow-sm" />
             ) : (
               <span className="font-heading text-2xl md:text-3xl font-bold text-gold-gradient">
                 {siteConfig.name}

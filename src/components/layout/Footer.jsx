@@ -30,7 +30,7 @@ const Footer = () => {
           <div>
             <Link to="/" className="inline-block mb-4">
               {siteConfig.logoUrl ? (
-                <img src={siteConfig.logoUrl} alt={siteConfig.name} className="h-14 w-auto" />
+                <img src={siteConfig.logoUrl} alt={siteConfig.name} className="h-12 md:h-14 w-auto object-contain rounded-full shadow-sm" />
               ) : (
                 <span className="font-heading text-gold-gradient text-2xl md:text-3xl font-bold">
                   {siteConfig.name}

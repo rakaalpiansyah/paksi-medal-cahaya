@@ -1,7 +1,9 @@
 export const siteConfig = {
   name: "PAKSI MEDAL",
   fullName: "PAKSI MEDAL CAHAYA SILIWANGI",
-  logoUrl: "", // Nanti isi path logo di sini (contoh: "/logo.png") jika ingin menampilkan gambar logo
+  logoUrl: "/logo.png", // Nanti isi path logo di sini (contoh: "/logo.png") jika ingin menampilkan gambar logo
+  heroBgUrl: "https://images.unsplash.com/photo-1555597673-b21d5c935865?q=80&w=2070&auto=format&fit=crop", // Ganti dengan URL foto atau path lokal (contoh: "/bg.jpg")
+  heroVideoUrl: "", // Ganti dengan URL video mp4 jika ingin menggunakan video latar belakang (contoh: "/video.mp4")
   tagline: "Melestarikan Warisan Budaya Pencak Silat Nusantara",
   description:
     "PAKSI adalah paguron yang didedikasikan untuk melestarikan dan mengembangkan seni bela diri pencak silat sebagai warisan budaya tak benda bangsa Indonesia. Dengan semangat persaudaraan, kami membina generasi penerus silat yang tangguh dan berbudi luhur.",
@@ -50,7 +52,6 @@ export const siteConfig = {
   stats: [
     { value: "39+", label: "Tahun Berdiri" },
     { value: "500+", label: "Anggota Aktif" },
-    { value: "25+", label: "Cabang Daerah" },
     { value: "100+", label: "Penghargaan" },
   ],
 }
