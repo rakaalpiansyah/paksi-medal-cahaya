@@ -12,23 +12,8 @@ const PengurusSection = ({ limit, hideHeader }) => {
   const scrollRef = useRef(null);
   const isSlider = !!limit;
 
-  useEffect(() => {
-    if (!isSlider || displayedPengurus.length <= 1) return;
-    
-    const timer = setInterval(() => {
-      if (scrollRef.current) {
-        const { scrollLeft, scrollWidth, clientWidth } = scrollRef.current;
-        if (scrollLeft + clientWidth >= scrollWidth - 10) {
-          scrollRef.current.scrollTo({ left: 0, behavior: 'smooth' });
-        } else {
-          const cardWidth = scrollRef.current.firstElementChild?.clientWidth || 300;
-          scrollRef.current.scrollBy({ left: cardWidth + 24, behavior: 'smooth' });
-        }
-      }
-    }, 4000);
-    
-    return () => clearInterval(timer);
-  }, [isSlider, displayedPengurus.length]);
+  // Auto-scroll dinonaktifkan agar tidak membuat card tersangkut setengah di desktop
+  // Pengurus sekarang menggunakan flex-wrap di desktop sehingga semua terlihat rapi.
 
   const containerVariants = {
     hidden: { opacity: 0 },
@@ -83,8 +68,7 @@ const PengurusSection = ({ limit, hideHeader }) => {
             whileInView={{ opacity: 1 }}
             viewport={{ once: true }}
             transition={{ duration: 0.8 }}
-            ref={scrollRef}
-            className="flex gap-6 mt-16 overflow-x-auto snap-x snap-mandatory hide-scrollbar pb-12 pt-6 -mx-4 px-4 sm:mx-0 sm:px-0"
+            className="flex gap-6 mt-16 pb-12 pt-6 overflow-x-auto lg:flex-wrap lg:justify-center lg:overflow-x-visible snap-x snap-mandatory hide-scrollbar -mx-4 px-4 sm:mx-0 sm:px-0"
             style={{ scrollbarWidth: 'none', msOverflowStyle: 'none' }}
           >
             {displayedPengurus.map((person, idx) => (

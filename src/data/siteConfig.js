@@ -1,5 +1,5 @@
 export const siteConfig = {
-  name: "PAKSI MEDAL",
+  name: "PAGURON PENCAK SILAT",
   fullName: "PAKSI MEDAL CAHAYA SILIWANGI",
   logoUrl: "/logo.png", // Nanti isi path logo di sini (contoh: "/logo.png") jika ingin menampilkan gambar logo
   heroBgUrl: "https://images.unsplash.com/photo-1555597673-b21d5c935865?q=80&w=2070&auto=format&fit=crop", // Ganti dengan URL foto atau path lokal (contoh: "/bg.jpg")

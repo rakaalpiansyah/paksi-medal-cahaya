@@ -22,3 +22,14 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Build and Deploy Artifacts
+deploy.zip
+dist.zip
+test_deploy/
+
+# Backend Vendor
+api/vendor/
+
+# Local utilities
+remove_bg.py
